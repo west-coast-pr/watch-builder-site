@@ -1,0 +1,28 @@
+@font-face { font-family: Jost; src: url("jost.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #1a1917; color: #f3ead8; font: 1.0625rem/1.55 Jost, Futura, "Century Gothic", system-ui, sans-serif; }
+a { color: #cda766; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid #f3ead8; outline-offset: 2px; }
+h1, h2 { font-weight: 500; line-height: 1.12; text-wrap: balance; }
+p { margin: 0 0 .9rem; }
+.hero { display: grid; align-items: center; }
+.hero img { display: block; width: 100%; height: min(58vh, 26rem); object-fit: cover; }
+.intro { padding: 2rem 1.25rem 2.5rem; max-width: 34rem; }
+.intro h1 { font-size: clamp(2.6rem, 9vw, 4.4rem); margin: 0 0 1rem; }
+.intro p { font-size: 1.25rem; }
+.status { color: #cda766; }
+.steps { border-top: 1px solid #454037; padding: 2.5rem 1.25rem; }
+.steps div { max-width: 68rem; margin: 0 auto; display: grid; gap: 1.75rem; }
+.steps h2 { font-size: 1.35rem; margin: 0 0 .35rem; }
+.steps p { margin: 0; color: #d3c9b7; }
+.text { max-width: 38rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+.text h1 { font-size: 2.1rem; margin: 0 0 1rem; }
+.text h2 { font-size: 1.35rem; margin: 2.2rem 0 .4rem; }
+footer { border-top: 1px solid #454037; padding: 1.25rem; display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; justify-content: center; }
+footer a { padding: .6rem 0; }
+@media (min-width: 52rem) {
+  .hero { grid-template-columns: 1fr 1fr; }
+  .hero img { height: min(78vh, 44rem); }
+  .intro { padding: 2rem 3rem 2rem max(1.25rem, calc((100vw - 68rem) / 2)); max-width: none; }
+  .steps div { grid-template-columns: repeat(3, 1fr); gap: 3rem; }
+}
